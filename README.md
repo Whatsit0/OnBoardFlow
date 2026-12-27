@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="C:\Users\levin\Downloads\OnBoardAPK\hero-keyboard.jpg" alt="OnBoard Flow minimal isometric keyboard illustration" width="100%" />
+  <img src="hero-keyboard.jpg" alt="OnBoard Flow minimal isometric keyboard illustration" width="100%" />
 </p>
 
 <h1 align="center">OnBoard Flow</h1>
