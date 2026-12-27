@@ -36,7 +36,7 @@ Connect your Android phone to the **OnBoard Flow Windows receiver** over the sam
 ## Everyday tools tucked right into the keyboard
 
 <p align="center">
-  <img src="C:\Users\levin\Downloads\OnBoardAPK\clipboard-tools.jpg" alt="Smart clipboard, Paste-to-Type, quick adjustments, and emoji picker" width="100%" />
+  <img src="remote-sync.jpg" alt="Smart clipboard, Paste-to-Type, quick adjustments, and emoji picker" width="100%" />
 </p>
 
 - **Collapsible top-stacked toolbar** — starts completely hidden (`^`) every time you open the keyboard so you get maximum screen space. Tap `^` to reveal the icon-only **Clipboard**, labeled **Paste-to-Type**, and icon-only **Settings (`•••`)** bar right above the suggestion strip; tap `v` to tuck it back away.
