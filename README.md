@@ -21,7 +21,7 @@ So **OnBoard Flow** keeps the everyday typing experience dead simple — clean f
 ## Phone to PC, without the fuss
 
 <p align="center">
-  <img src="C:\Users\levin\Downloads\OnBoardAPK\remote-sync.jpg" alt="Typing and syncing smoothly from Android phone to Windows laptop" width="100%" />
+  <img src="remote-sync.jpg" alt="Typing and syncing smoothly from Android phone to Windows laptop" width="100%" />
 </p>
 
 Connect your Android phone to the **OnBoard Flow Windows receiver** over the same Wi-Fi network, mobile hotspot, USB tethering, or Bluetooth:
